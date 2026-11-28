@@ -64,12 +64,12 @@
 .post-card .tag-chips { padding-top: 10px; border-top: 1px solid #eef0f3; }
 .post-card .tag-chip { font-size: 12px; background-color: #f6f7f9; }
 
-/* Labels page: an index of labels, each linking to its filter on /blog/ */
-.label-index { list-style: none; margin: 0; padding: 0; }
-.label-index li { margin: 0 0 14px; }
-.label-index .tag-chip { font-size: 15px; margin-right: 8px; }
-.label-index-count { font-size: 14px; color: #6b7280; }
-.label-index-desc { display: block; margin-top: 2px; color: #4a5160; }
+/* Labels page: a table of labels, each linking to its filter on /blog/ */
+table.label-index { width: 100%; }
+table.label-index td { vertical-align: middle; }
+table.label-index td:first-child { white-space: nowrap; width: 1%; padding-right: 24px; }
+table.label-index .tag-chip { font-size: 14px; margin: 0 4px 0 0; }
+.label-index-count { font-size: 13px; color: #6b7280; }
 
 /* Theme: auto follows the reader's system setting; the header button can force light or dark
    (stored as data-theme on <html>). */
@@ -110,7 +110,6 @@
   .post-card .tag-chip { background-color: #232832; }
 
   .label-index-count { color: #9aa0aa; }
-  .label-index-desc { color: #b4b9c2; }
 
   /* Diagrams are drawn for a light background, so show them on a light card. */
   .post-content img[src$=".svg"] {
