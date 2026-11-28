@@ -5,6 +5,8 @@ date: 2026-11-28 00:01:00 -0800
 series: agents-secured
 part: 1
 tagline: "Q1, what are we working on? Part one: what is a model?"
+description: "Agents, Secured, part 1: Q1, what are we working on? Part one: what is a model?"
+image: /assets/blog/raw-talent/card.png
 ---
 
 The last post set the goal. Nobody can promise an AI agent will never be fooled, so "safe" means a small blast radius: when it's fooled or goes wrong, it can't reach, do or spend much that matters.

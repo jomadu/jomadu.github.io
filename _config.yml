@@ -27,3 +27,11 @@ exclude:
   - README.md
   - vendor
   - preview.sh
+
+# Link previews (iMessage, Slack, LinkedIn): the headshot unless a page sets its own `image:`
+# (each series post points at its title card).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/headshot.jpg

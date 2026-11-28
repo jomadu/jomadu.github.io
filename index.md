@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Home
+description: Security engineer. Writing about AI agents and how to secure them.
 ---
 
 <img class="headshot" src="/assets/img/headshot.jpg" alt="Max Dunn" width="160" height="160">
