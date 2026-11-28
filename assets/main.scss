@@ -73,6 +73,25 @@ table.label-index td:first-child { white-space: nowrap; width: 1%; padding-right
 table.label-index .tag-chip { font-size: 14px; margin: 0 4px 0 0; }
 .label-index-count { font-size: 13px; color: #6b7280; }
 
+/* Search box and pager on /blog/ */
+.blog-search {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 16px;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid #d5d9e0;
+  border-radius: 8px;
+}
+.blog-search:focus { outline: 2px solid #2a7ae2; outline-offset: 1px; }
+.blog-pager { display: flex; justify-content: space-between; align-items: center; margin: 0 0 24px; }
+.blog-pager .is-disabled { color: #a0a6b0; }
+.blog-pager-pos { font-size: 14px; color: #6b7280; }
+
 /* Theme: auto follows the reader's system setting; the header button can force light or dark
    (stored as data-theme on <html>). */
 @mixin dark-theme {
@@ -114,6 +133,10 @@ table.label-index .tag-chip { font-size: 14px; margin: 0 4px 0 0; }
   .post-card-upcoming h3 { color: #7d838d; }
 
   .label-index-count { color: #9aa0aa; }
+
+  .blog-search { background-color: #16181d; border-color: #3a3f4b; }
+  .blog-pager .is-disabled { color: #5c626d; }
+  .blog-pager-pos { color: #9aa0aa; }
 
   /* Diagrams are drawn for a light background, so show them on a light card. */
   .post-content img[src$=".svg"] {

@@ -4,4 +4,4 @@
 #        ./preview.sh --future   -> also show scheduled posts
 cd "$(dirname "$0")"
 exec docker run --rm -it -p 4000:4000 -v "$PWD":/site -w /site ruby:3.3 sh -c \
-  "bundle config set --local path vendor/bundle && bundle install --quiet && bundle exec jekyll serve --host 0.0.0.0 $*"
+  "bundle config set --local path vendor/bundle && bundle install --quiet && bundle exec jekyll serve --host 0.0.0.0 $(test -f _config.local.yml && echo --config _config.yml,_config.local.yml) $*"

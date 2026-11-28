@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /blog/search.json
+---
+[
+{%- for post in site.posts %}
+  {"url": {{ post.url | relative_url | jsonify }}, "text": {{ post.content | strip_html | normalize_whitespace | truncate: 20000 | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+]
