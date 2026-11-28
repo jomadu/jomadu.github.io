@@ -1,0 +1,13 @@
+# One entry per series. A post joins a series with front matter `series: <slug>` and `part: <n>`.
+# `parts` lists every planned part, so the index can show upcoming ones (dated, unlinked).
+- slug: agents-secured
+  title: "Agents, Secured"
+  tagline: "How AI agents work, and how to make them safe."
+  parts:
+    - { part: 0, title: "Meet the new hire", slug: meet-the-new-hire, date: 2026-11-28 }
+    - { part: 1, title: "Raw talent", slug: raw-talent, date: 2026-11-28 }
+    - { part: 2, title: "Here's your badge", slug: heres-your-badge, date: 2026-12-01 }
+    - { part: 3, title: "What could possibly go wrong?", slug: what-could-possibly-go-wrong, date: 2026-12-03 }
+    - { part: 4, title: "Good walls make good neighbors", slug: good-walls-make-good-neighbors, date: 2026-12-08 }
+    - { part: 5, title: "The employee handbook", slug: the-employee-handbook, date: 2026-12-10 }
+    - { part: 6, title: "Undercover boss", slug: undercover-boss, date: 2026-12-15 }

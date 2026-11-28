@@ -1,0 +1,30 @@
+title: Max Dunn
+description: Security engineer. Writing about AI agents and how to secure them.
+url: https://jomadu.github.io
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /blog/posts/:title/
+future: false
+
+feed:
+  path: blog/feed.xml
+
+minima:
+  social_links:
+    github: jomadu
+    linkedin: maxdunn123
+
+header_pages:
+  - blog/index.md
+  - blog/series/index.md
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - preview.sh

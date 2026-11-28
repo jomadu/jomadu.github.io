@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign series = site.data.series | where: "slug", page.series | first -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    {%- if series %}
+    <p class="post-series"><em>Part {{ page.part }} of <a href="{{ '/blog/series/' | append: series.slug | append: '/' | relative_url }}">{{ series.title }}</a>{% if page.tagline %}: {{ page.tagline }}{% endif %}</em></p>
+    {%- endif %}
+    <p class="post-meta"><time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  {%- if series %}
+  {%- assign in_series = site.posts | where: "series", page.series | sort: "part" -%}
+  {%- assign prev_part = page.part | minus: 1 -%}
+  {%- assign next_part = page.part | plus: 1 -%}
+  {%- assign prev_post = in_series | where: "part", prev_part | first -%}
+  {%- assign next_post = in_series | where: "part", next_part | first -%}
+  <nav class="series-nav">
+    {%- if prev_post %}<p>Previous: <a href="{{ prev_post.url | relative_url }}">Part {{ prev_post.part }}: {{ prev_post.title }}</a></p>{% endif %}
+    {%- if next_post %}<p>Next: <a href="{{ next_post.url | relative_url }}">Part {{ next_post.part }}: {{ next_post.title }}</a></p>{% endif %}
+    <p><a href="{{ '/blog/series/' | append: series.slug | append: '/' | relative_url }}">All of {{ series.title }}</a></p>
+  </nav>
+  {%- endif %}
+</article>
