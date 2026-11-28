@@ -11,4 +11,4 @@ I spent two years writing robot control software at Olis Robotics, then six at T
 
 Lately I've been spending my time on AI agents: how to keep them secure, and tools that help coding agents do real work, which I keep on GitHub at [colchuck-ai](https://github.com/colchuck-ai). I'm writing about the security side in [Agents, Secured](/blog/series/agents-secured/).
 
-[GitHub User (jomadu)](https://github.com/jomadu) · [GitHub Org (colchuck-ai)](https://github.com/colchuck-ai) · [LinkedIn](https://www.linkedin.com/in/maxdunn123)
+[GH User (jomadu)](https://github.com/jomadu) · [GH Org (colchuck-ai)](https://github.com/colchuck-ai) · [LinkedIn](https://www.linkedin.com/in/maxdunn123)
