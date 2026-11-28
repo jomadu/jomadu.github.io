@@ -5,6 +5,8 @@ date: 2026-12-01 00:00:00 -0800
 series: agents-secured
 part: 2
 tagline: "Q1, what are we working on? Part two: what does an agent add?"
+description: "Agents, Secured, part 2: Q1, what are we working on? Part two: what does an agent add?"
+image: /assets/blog/heres-your-badge/card.png
 ---
 
 We're still on the first of the four questions [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf): what are we working on?
