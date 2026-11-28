@@ -5,12 +5,21 @@ layout: default
 <h1>{{ series.title }}</h1>
 <p><em>{{ series.tagline }}</em></p>
 {{ content }}
-<ol class="series-parts" start="0">
+<ul class="post-cards">
 {%- for p in series.parts %}
   {%- assign post = site.posts | where: "series", series.slug | where: "part", p.part | first -%}
-  <li>
-  {%- if post %}<a href="{{ post.url | relative_url }}">{{ p.title }}</a> <span class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</span>
-  {%- else %}{{ p.title }} <span class="post-meta">coming {{ p.date | date: "%B %-d" }}</span>{% endif %}
+  {%- if post %}
+  <li class="post-card">
+    <span class="post-meta">Part {{ p.part }} · {{ post.date | date: "%B %-d, %Y" }}</span>
+    <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ p.title }}</a></h3>
+    {%- if post.tagline %}<p class="post-card-summary">{{ post.tagline }}</p>{% endif %}
+    {% include tag-chips.html tags=post.tags %}
   </li>
+  {%- else %}
+  <li class="post-card post-card-upcoming">
+    <span class="post-meta">Part {{ p.part }} · coming {{ p.date | date: "%B %-d" }}</span>
+    <h3>{{ p.title }}</h3>
+  </li>
+  {%- endif %}
 {%- endfor %}
-</ol>
+</ul>

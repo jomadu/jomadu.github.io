@@ -63,6 +63,8 @@
 .post-card-summary { margin: 0 0 10px; color: #4a5160; }
 .post-card .tag-chips { padding-top: 10px; border-top: 1px solid #eef0f3; }
 .post-card .tag-chip { font-size: 12px; background-color: #f6f7f9; }
+.post-card-upcoming { border-style: dashed; background-color: transparent; }
+.post-card-upcoming h3 { color: #8a909a; }
 
 /* Labels page: a table of labels, each linking to its filter on /blog/ */
 table.label-index { width: 100%; }
@@ -108,6 +110,8 @@ table.label-index .tag-chip { font-size: 14px; margin: 0 4px 0 0; }
   .post-card-summary { color: #b4b9c2; }
   .post-card .tag-chips { border-top-color: #2a2e36; }
   .post-card .tag-chip { background-color: #232832; }
+  .post-card-upcoming { background-color: transparent; }
+  .post-card-upcoming h3 { color: #7d838d; }
 
   .label-index-count { color: #9aa0aa; }
 
