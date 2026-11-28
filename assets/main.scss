@@ -47,3 +47,10 @@
     padding: 12px;
   }
 }
+
+/* Footer: two columns, contact on the right. */
+.site-footer .footer-col-1 { width: calc(55% - (#{$spacing-unit} / 2)); }
+.site-footer .footer-col-2 { width: calc(45% - (#{$spacing-unit} / 2)); }
+@media (max-width: 600px) {
+  .site-footer .footer-col-1, .site-footer .footer-col-2 { width: calc(100% - (#{$spacing-unit} / 2)); }
+}
