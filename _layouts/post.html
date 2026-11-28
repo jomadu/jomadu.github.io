@@ -9,6 +9,7 @@ layout: default
     <p class="post-series"><em>Part {{ page.part }} of <a href="{{ '/blog/series/' | append: series.slug | append: '/' | relative_url }}">{{ series.title }}</a>{% if page.tagline %}: {{ page.tagline }}{% endif %}</em></p>
     {%- endif %}
     <p class="post-meta"><time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    {% include tag-chips.html tags=page.tags %}
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">

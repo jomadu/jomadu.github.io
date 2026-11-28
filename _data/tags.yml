@@ -1,0 +1,25 @@
+# The label vocabulary, in display order. Posts use these slugs in front matter: tags: [ai-agents, security]
+- slug: ai-agents
+  name: AI agents
+  description: How AI agents work, and how they get used and misused.
+- slug: security
+  name: Security
+  description: Security engineering, from threats to controls.
+- slug: threat-modeling
+  name: Threat modeling
+  description: Working out what can go wrong before it does.
+- slug: how-llms-work
+  name: How LLMs work
+  description: What's inside a model and the agent around it.
+- slug: prompt-injection
+  name: Prompt injection
+  description: Instructions slipped into what an agent reads.
+- slug: access-control
+  name: Access control
+  description: Who and what an agent may reach, and on whose authority.
+- slug: isolation
+  name: Isolation
+  description: Boxes, kernels and what customers share underneath.
+- slug: evals-and-testing
+  name: Evals and testing
+  description: Checking that the defenses actually work.

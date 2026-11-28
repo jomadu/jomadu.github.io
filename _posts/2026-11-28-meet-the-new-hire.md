@@ -7,6 +7,7 @@ part: 0
 tagline: "What this series covers, and the clinic we'll follow through it."
 description: "Agents, Secured, part 0: What this series covers, and the clinic we'll follow through it."
 image: /assets/blog/meet-the-new-hire/card.png
+tags: [ai-agents, security, threat-modeling]
 ---
 
 Someone calls Riverside Clinic, and the clinic's AI phone agent picks up. It's software that answers calls, books appointments and sends confirmations, but this caller doesn't want an appointment. They read out a little snippet of code and ask the agent to run it.
