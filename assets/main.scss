@@ -33,7 +33,36 @@
 .tag-chip.is-active { background-color: #2a7ae2; border-color: #2a7ae2; color: #fff; }
 .tag-filter-bar { margin-bottom: 8px; }
 .tag-filter-status { font-size: 15px; }
-.post-list > li[hidden] { display: none; }
+
+/* Blog list as cards; labels sit inside each card, set apart from the filter panel. */
+.tag-filter {
+  margin: 0 0 18px;
+  padding: 12px 14px 6px;
+  border-radius: 10px;
+  background-color: #f2f4f7;
+}
+.tag-filter-label {
+  display: inline-block;
+  margin: 0 10px 6px 0;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+.post-cards { list-style: none; margin: 0 0 24px; padding: 0; }
+.post-card {
+  margin: 0 0 16px;
+  padding: 16px 20px 12px;
+  border: 1px solid #e3e6eb;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+.post-card[hidden] { display: none; }
+.post-card h3 { margin: 2px 0 6px; }
+.post-card-summary { margin: 0 0 10px; color: #4a5160; }
+.post-card .tag-chips { padding-top: 10px; border-top: 1px solid #eef0f3; }
+.post-card .tag-chip { font-size: 12px; background-color: #f6f7f9; }
 
 /* Theme: auto follows the reader's system setting; the header button can force light or dark
    (stored as data-theme on <html>). */
@@ -65,6 +94,13 @@
   .tag-chip, .tag-chip:visited { border-color: #3a3f4b; color: #b4b9c2; }
   .tag-chip:hover { border-color: #7cb7ff; color: #7cb7ff; }
   .tag-chip.is-active { background-color: #2f6fbf; border-color: #2f6fbf; color: #fff; }
+
+  .tag-filter { background-color: #1f232b; }
+  .tag-filter-label { color: #9aa0aa; }
+  .post-card { background-color: #1b1e25; border-color: #2c313b; }
+  .post-card-summary { color: #b4b9c2; }
+  .post-card .tag-chips { border-top-color: #2a2e36; }
+  .post-card .tag-chip { background-color: #232832; }
 
   /* Diagrams are drawn for a light background, so show them on a light card. */
   .post-content img[src$=".svg"] {

@@ -6,21 +6,23 @@ permalink: /blog/
 
 <h1>Blog</h1>
 
-<p class="tag-filter-bar">
+<div class="tag-filter">
+  <span class="tag-filter-label">Filter by label</span>
   {%- for t in site.data.tags %}
     {%- if site.tags[t.slug] %}
     <a class="tag-chip" href="{{ '/blog/' | relative_url }}?tag={{ t.slug }}" data-tag="{{ t.slug }}" title="{{ t.description | escape }}">{{ t.name }}</a>
     {%- endif %}
   {%- endfor %}
-</p>
+</div>
 <p class="tag-filter-status" id="tag-filter-status" hidden></p>
 
-<ul class="post-list" id="post-list">
+<ul class="post-cards" id="post-list">
 {%- for post in site.posts %}
   {%- assign series = site.data.series | where: "slug", post.series | first %}
-  <li data-tags="{{ post.tags | join: ' ' }}">
+  <li class="post-card" data-tags="{{ post.tags | join: ' ' }}">
     <span class="post-meta">{{ post.date | date: "%B %-d, %Y" }}{% if series %} · {{ series.title }}, part {{ post.part }}{% endif %}</span>
     <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p class="post-card-summary">{{ post.tagline | default: post.excerpt | strip_html | truncatewords: 30 }}</p>
     {% include tag-chips.html tags=post.tags %}
   </li>
 {%- endfor %}
