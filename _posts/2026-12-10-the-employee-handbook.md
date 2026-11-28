@@ -91,7 +91,9 @@ The clinic's controls for this agent:
 - Sending patient data to a new destination waits for a staff member's approval, and they're shown what the request will do: the weekly unpaid-claims list, with names and balances, going to an address the agent has never sent to.
 - A scheduled restart clears its conversation history but not its memory, so the clinic reviews that memory on a schedule, and a change that slips in doesn't stay forever.
 
-The first control, that emails never become standing rules, can be built into how the agent is put together. Simon Willison calls the design the dual LLM pattern [[9]](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/) [[10]](https://arxiv.org/abs/2506.08837). A second model, with no tools and no memory, reads each email to the referral inbox and fills in a fixed form: the patient, the referring doctor, the reason and the date. The operations agent works from the form and never sees the email itself, so a "process update" has no field to go in. The reading model can still be fooled, but the most it can do is fill in a field wrong. The pattern only works when the clinic knows ahead of time what it needs out of the text, which is why it fits a referral and not the back-office assistant's research, where reading the page is the whole job.
+The first control, that emails never become standing rules, can be built into how the agent is put together. Simon Willison calls the design the dual LLM pattern [[9]](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/) [[10]](https://arxiv.org/abs/2506.08837). A second model, with no tools and no memory, reads each email to the referral inbox and fills in a fixed form: the patient, the referring doctor, the reason and the date. The operations agent works from the form and never sees the email itself, so the only way a "process update" can reach it is as text in one of those four fields, such as the reason. The reading model can still be fooled, but the most it can do is fill in a field wrong. The pattern only works when the clinic knows ahead of time what it needs out of the text, which is why it fits a referral and not the back-office assistant's research, where reading the page is the whole job.
+
+![The dual LLM pattern](/assets/blog/the-employee-handbook/the-employee-handbook-1.svg)
 
 None of these controls needs anyone to spot which email was the bad one. The "process updates" never become rules, and the final send stops at a person who can see where it's going.
 
@@ -101,7 +103,7 @@ The last control sits outside the box: watching what the agent does over time, f
 
 The lethal trifecta is what makes an agent leak: it reads untrusted input, it sees private data, and it has a way to send things out. The plan is to take one of the three parts away wherever you can. The platform does that for code the agent runs: the box holds no keys and has no open network. But the clinic's agents need all three to do their jobs. So for the parts it can't remove, the builder uses narrow tools and checks before acting.
 
-![Who stops what](/assets/blog/the-employee-handbook/the-employee-handbook-1.svg)
+![Who stops what](/assets/blog/the-employee-handbook/the-employee-handbook-2.svg)
 
 The threats split between the two jobs like this:
 
