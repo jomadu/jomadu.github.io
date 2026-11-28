@@ -6,15 +6,15 @@ permalink: /blog/tags/
 
 <h1>Labels</h1>
 
+<ul class="label-index">
 {%- for t in site.data.tags %}
   {%- assign posts = site.tags[t.slug] %}
   {%- if posts %}
-<h2 id="{{ t.slug }}">{{ t.name }}</h2>
-<p class="post-meta">{{ t.description }} <a href="{{ '/blog/' | relative_url }}?tag={{ t.slug }}">Filter the blog</a></p>
-<ul>
-  {%- for post in posts %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</span></li>
-  {%- endfor %}
-</ul>
+  <li id="{{ t.slug }}">
+    <a class="tag-chip" href="{{ '/blog/' | relative_url }}?tag={{ t.slug }}" data-tag="{{ t.slug }}">{{ t.name }}</a>
+    <span class="label-index-count">{{ posts.size }} {% if posts.size == 1 %}post{% else %}posts{% endif %}</span>
+    <span class="label-index-desc">{{ t.description }}</span>
+  </li>
   {%- endif %}
 {%- endfor %}
+</ul>
