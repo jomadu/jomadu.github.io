@@ -1,0 +1,83 @@
+---
+---
+
+@import "minima";
+
+/* Homepage headshot */
+.headshot {
+  float: right;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0.3em 0 1em 1.5em;
+}
+@media (max-width: 600px) {
+  .headshot { float: none; display: block; margin: 0 auto 1.2em; }
+}
+
+/* Theme: auto follows the reader's system setting; the header button can force light or dark
+   (stored as data-theme on <html>). */
+@mixin dark-theme {
+  color-scheme: dark;
+
+  body { background-color: #16181d; color: #d7dae0; }
+  a { color: #7cb7ff; }
+  a:visited { color: #b9a3ff; }
+  hr { border-color: #2f3440; }
+
+  .site-header { border-top-color: #3a3f4b; border-bottom-color: #2a2e36; }
+  .site-title, .site-title:visited { color: #e6e8ec; }
+  .site-nav { background-color: #16181d; border-color: #2a2e36; }
+  .site-nav .page-link { color: #d7dae0; }
+  .site-nav .menu-icon > svg path { fill: #d7dae0; }
+  .site-footer { border-top-color: #2a2e36; }
+  .post-meta, .footer-col-wrapper, .social-media-list a { color: #9aa0aa; }
+  .svg-icon { fill: #9aa0aa; }
+
+  blockquote { color: #a7adb8; border-left-color: #3a3f4b; }
+  code, pre { background-color: #1f232b; border-color: #2f3440; color: #e0e3e8; }
+  .highlight, .highlight .w { background-color: #1f232b; }
+  table { color: #d7dae0; border-color: #2f3440; }
+  table th { background-color: #222731; border-color: #2f3440; }
+  table td { border-color: #2f3440; }
+  table tr:nth-child(even) { background-color: #1b1f26; }
+
+  /* Diagrams are drawn for a light background, so show them on a light card. */
+  .post-content img[src$=".svg"] {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 12px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) { @include dark-theme; }
+}
+html[data-theme="dark"] { @include dark-theme; }
+html[data-theme="light"] { color-scheme: light; }
+
+/* Theme toggle button in the header */
+.theme-toggle {
+  float: right;
+  margin: 14px 0 0 20px;
+  padding: 3px 10px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 14px;
+  opacity: 0.75;
+  cursor: pointer;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible { opacity: 1; }
+@media (max-width: 600px) {
+  .theme-toggle { margin-right: 44px; }
+}
+
+/* Footer: two columns, contact on the right. */
+.site-footer .footer-col-1 { width: calc(55% - (#{$spacing-unit} / 2)); }
+.site-footer .footer-col-2 { width: calc(45% - (#{$spacing-unit} / 2)); }
+@media (max-width: 600px) {
+  .site-footer .footer-col-1, .site-footer .footer-col-2 { width: calc(100% - (#{$spacing-unit} / 2)); }
+}

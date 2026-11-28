@@ -13,10 +13,9 @@ future: false
 feed:
   path: blog/feed.xml
 
-minima:
-  social_links:
-    github: jomadu
-    linkedin: maxdunn123
+# Minima 2.5 (the version GitHub Pages ships) reads these for the footer icons.
+github_username: jomadu
+linkedin_username: maxdunn123
 
 header_pages:
   - blog/index.md
