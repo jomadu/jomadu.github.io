@@ -4,6 +4,10 @@ layout: default
 {%- assign series = site.data.series | where: "slug", page.series | first -%}
 <h1>{{ series.title }}</h1>
 <p><em>{{ series.tagline }}</em></p>
+{%- assign latest = site.posts | where: "series", series.slug | first -%}
+{%- if latest %}
+<p class="post-meta">Updated {{ latest.date | date: "%B %-d, %Y" }}</p>
+{%- endif %}
 {{ content }}
 <ul class="post-cards">
 {%- for p in series.parts %}
