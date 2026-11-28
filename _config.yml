@@ -20,6 +20,7 @@ linkedin_username: maxdunn123
 header_pages:
   - blog/index.md
   - blog/series/index.md
+  - blog/tags/index.md
 
 exclude:
   - Gemfile

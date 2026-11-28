@@ -7,6 +7,7 @@ part: 3
 tagline: "Q2, what can go wrong? How do agents get turned against their owners?"
 description: "Agents, Secured, part 3: Q2, what can go wrong? How do agents get turned against their owners?"
 image: /assets/blog/what-could-possibly-go-wrong/card.png
+tags: [ai-agents, security, threat-modeling, prompt-injection]
 ---
 
 The last two posts asked the first of Adam Shostack's four questions about Riverside Clinic's agents (a made-up clinic), and this one takes the second: what can go wrong? [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf)

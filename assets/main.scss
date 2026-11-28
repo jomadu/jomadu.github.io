@@ -15,6 +15,26 @@
   .headshot { float: none; display: block; margin: 0 auto 1.2em; }
 }
 
+
+/* Label chips */
+.tag-chips { display: block; margin-top: 4px; }
+.tag-chip {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 1px 10px;
+  font-size: 13px;
+  border: 1px solid #c9ced6;
+  border-radius: 12px;
+  color: #4a5160;
+  text-decoration: none;
+}
+.tag-chip:visited { color: #4a5160; }
+.tag-chip:hover { border-color: #2a7ae2; color: #2a7ae2; text-decoration: none; }
+.tag-chip.is-active { background-color: #2a7ae2; border-color: #2a7ae2; color: #fff; }
+.tag-filter-bar { margin-bottom: 8px; }
+.tag-filter-status { font-size: 15px; }
+.post-list > li[hidden] { display: none; }
+
 /* Theme: auto follows the reader's system setting; the header button can force light or dark
    (stored as data-theme on <html>). */
 @mixin dark-theme {
@@ -41,6 +61,10 @@
   table th { background-color: #222731; border-color: #2f3440; }
   table td { border-color: #2f3440; }
   table tr:nth-child(even) { background-color: #1b1f26; }
+
+  .tag-chip, .tag-chip:visited { border-color: #3a3f4b; color: #b4b9c2; }
+  .tag-chip:hover { border-color: #7cb7ff; color: #7cb7ff; }
+  .tag-chip.is-active { background-color: #2f6fbf; border-color: #2f6fbf; color: #fff; }
 
   /* Diagrams are drawn for a light background, so show them on a light card. */
   .post-content img[src$=".svg"] {

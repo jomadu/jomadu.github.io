@@ -7,6 +7,7 @@ part: 5
 tagline: "Q3, what are we going to do about it? Part two: the builder's job, and where the two jobs meet."
 description: "Agents, Secured, part 5: Q3, what are we going to do about it? Part two: the builder's job, and where the two jobs meet."
 image: /assets/blog/the-employee-handbook/card.png
+tags: [ai-agents, security, prompt-injection, access-control]
 ---
 
 We're still on the third of Adam Shostack's four questions [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf), and this post is its second half.

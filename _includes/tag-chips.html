@@ -1,0 +1,8 @@
+{%- if include.tags and include.tags.size > 0 -%}
+<span class="tag-chips">
+  {%- for t in include.tags -%}
+    {%- assign info = site.data.tags | where: "slug", t | first -%}
+    <a class="tag-chip" href="{{ '/blog/' | relative_url }}?tag={{ t }}" data-tag="{{ t }}">{{ info.name | default: t }}</a>
+  {%- endfor -%}
+</span>
+{%- endif -%}

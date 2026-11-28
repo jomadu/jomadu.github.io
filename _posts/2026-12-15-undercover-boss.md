@@ -7,6 +7,7 @@ part: 6
 tagline: "Q4: how do we know the defenses work?"
 description: "Agents, Secured, part 6: Q4: how do we know the defenses work?"
 image: /assets/blog/undercover-boss/card.png
+tags: [ai-agents, security, threat-modeling, evals-and-testing]
 ---
 
 This series has followed four questions that Adam Shostack uses for anything you want to protect: what are we working on, what can go wrong, what are we going to do about it, and did we do a good job? [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf) We've asked the first three about Riverside Clinic's agents: a phone agent that answers calls and books appointments, a back-office assistant that does paperwork with general tools like a shell and the web, and an operations agent that never stops, working the referral inbox and chasing unpaid claims with a memory that carries across days.

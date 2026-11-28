@@ -7,6 +7,7 @@ part: 4
 tagline: "Q3, what are we going to do about it? Part one: the two jobs, and the platform's."
 description: "Agents, Secured, part 4: Q3, what are we going to do about it? Part one: the two jobs, and the platform's."
 image: /assets/blog/good-walls-make-good-neighbors/card.png
+tags: [ai-agents, security, access-control, isolation]
 ---
 
 We're on the third of Shostack's four questions: what are we going to do about it? [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf) The last post answered the second question for Riverside Clinic's agents, and it left a long list.
