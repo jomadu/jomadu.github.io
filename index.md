@@ -3,6 +3,8 @@ layout: default
 title: Home
 ---
 
+<img class="headshot" src="/assets/img/headshot.jpg" alt="Max Dunn" width="160" height="160">
+
 Hi, I'm Max. I started out as a software engineer and moved into security, and I still tend to solve security problems by writing code that does the work.
 
 I spent two years writing robot control software at Olis Robotics, then six at The Trade Desk, where I worked on platform security, compliance automation, security posture management, and paved-road CI/CD and release workflows built around workload-oriented boundaries.

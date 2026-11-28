@@ -1,0 +1,49 @@
+---
+---
+
+@import "minima";
+
+/* Homepage headshot */
+.headshot {
+  float: right;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0.3em 0 1em 1.5em;
+}
+@media (max-width: 600px) {
+  .headshot { float: none; display: block; margin: 0 auto 1.2em; }
+}
+
+/* Dark mode follows the reader's system setting. */
+@media (prefers-color-scheme: dark) {
+  html { color-scheme: dark; }
+  body { background-color: #16181d; color: #d7dae0; }
+  a { color: #7cb7ff; }
+  a:visited { color: #b9a3ff; }
+  hr { border-color: #2f3440; }
+
+  .site-header { border-top-color: #3a3f4b; border-bottom-color: #2a2e36; }
+  .site-title, .site-title:visited { color: #e6e8ec; }
+  .site-nav { background-color: #16181d; border-color: #2a2e36; }
+  .site-nav .page-link { color: #d7dae0; }
+  .site-nav .menu-icon > svg path { fill: #d7dae0; }
+  .site-footer { border-top-color: #2a2e36; }
+  .post-meta, .footer-col-wrapper, .social-media-list a { color: #9aa0aa; }
+  .svg-icon { fill: #9aa0aa; }
+
+  blockquote { color: #a7adb8; border-left-color: #3a3f4b; }
+  code, pre { background-color: #1f232b; border-color: #2f3440; color: #e0e3e8; }
+  .highlight, .highlight .w { background-color: #1f232b; }
+  table { color: #d7dae0; border-color: #2f3440; }
+  table th { background-color: #222731; border-color: #2f3440; }
+  table td { border-color: #2f3440; }
+  table tr:nth-child(even) { background-color: #1b1f26; }
+
+  /* Diagrams are drawn for a light background, so show them on a light card. */
+  .post-content img[src$=".svg"] {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 12px;
+  }
+}
