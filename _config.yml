@@ -10,6 +10,9 @@ plugins:
 permalink: /blog/posts/:title/
 future: false
 
+# Posts per page on /blog/ (pagination runs in the browser).
+blog_page_size: 10
+
 feed:
   path: blog/feed.xml
 

@@ -36,7 +36,7 @@ permalink: /blog/
   /* Search, label filter and pagination, all in the browser. State lives in the URL (?q=, ?tag=, ?page=).
      Without JavaScript the page lists every post. */
   (function () {
-    var PAGE_SIZE = window.BLOG_PAGE_SIZE || 10;
+    var PAGE_SIZE = window.BLOG_PAGE_SIZE || {{ site.blog_page_size | default: 10 }};
     var names = { {% for t in site.data.tags %}"{{ t.slug }}": "{{ t.name }}"{% unless forloop.last %}, {% endunless %}{% endfor %} };
     var items = Array.prototype.slice.call(document.querySelectorAll("#post-list > li"));
     var box = document.getElementById("blog-search");
