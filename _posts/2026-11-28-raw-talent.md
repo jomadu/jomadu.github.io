@@ -110,15 +110,15 @@ These aren't needed for the rest of the series, but people ask.
 
 ### The nested names
 
-Each name below sits inside the one above it:
+Each name below sits inside the one above it, so an LLM is also generative AI, deep learning, machine learning and AI.
 
-- AI: computers doing things that would take intelligence if a person did them
-- Machine learning: programs that learn from examples
-- Deep learning: neural networks with many layers
-- Generative AI: models that make things, not just label them
-- Large language models
+- AI: computers doing things that would take intelligence if a person did them. It's the widest term, and it includes programs that learn nothing. ELIZA, in the timeline below, followed rules people wrote, and so does a chess program that picks moves by searching with hand-written rules.
+- Machine learning: programs that learn their behavior from examples, which is how this post defined a model. Early spam filters counted which words showed up in emails people had marked as spam, which is machine learning with no neural network at all.
+- Deep learning: machine learning with neural networks that have many layers, like the ones above. The photo search that finds your dog and voice transcription are deep learning. It took off after AlexNet in 2012.
+- Generative AI: deep learning models that produce new text, images, audio or code. Earlier models mostly answered with a label, such as "spam," or a score, such as how likely a charge is to be fraud. Image generators and the clinic's text-to-speech voice are generative.
+- Large language models: generative models trained on huge amounts of text to predict the next word, with billions of knobs or more. GPT, Claude, Gemini and Llama are LLMs. "Large" has no fixed cutoff. It refers to the number of knobs and the amount of training text.
 
-When people say "AI" today, they usually mean the innermost one. Some models also take images or audio, and those are called multimodal.
+When people say "AI" today, they usually mean the innermost one. Some models also take images or audio as input, and those are called multimodal. The clinic's LLM gets the caller's words as text, and turning voice into that text is the job of speech-to-text.
 
 ### A short timeline
 
