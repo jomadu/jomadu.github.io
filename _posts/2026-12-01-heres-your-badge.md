@@ -22,7 +22,7 @@ Riverside Clinic, the made-up clinic this series follows, has a receptionist who
 
 Here's the phone agent and everything around it, drawn as a map of where information flows. Sharp rectangles are things outside the clinic's control, rounded ones are running code, the drum shapes are stored data, and the dashed boxes mark where one party's control ends and another's begins. The numbers on the arrows are the order things happen in one call. The diagram shows the finished setup, where the gateway holds the clinic's keys. In the first version the agent carries them itself, and [Post 04: Good walls make good neighbors](/blog/posts/good-walls-make-good-neighbors/) moves them.
 
-![Diagram](/assets/blog/heres-your-badge/heres-your-badge-1.svg)
+![Map of the phone agent: the caller, the agent loop in its box with its prompt, conversation history and memory, the gateway as the box's only way out, the model provider, the clinic's systems and the web, with numbered arrows for the order things happen in one call](/assets/blog/heres-your-badge/agent-loop.svg)
 
 That's a lot of boxes at once. The easiest way through it is to follow one phone call from start to finish and meet each part when the call reaches it.
 
@@ -112,7 +112,7 @@ Go back to the context the phone call built, the one the agent loop sent to the 
 
 (The real format differs by provider, but every part ends up in the same input.)
 
-![One block of text](/assets/blog/heres-your-badge/heres-your-badge-2.svg)
+![The context as one block of text: strips for the system prompt, tool definitions, the caller's request, a tool call and a tool result, each labeled with who wrote it, all going to the model as text](/assets/blog/heres-your-badge/one-block.svg)
 
 The clinic wrote the instructions and tool definitions, the caller wrote their request, the model wrote the tool call, and the calendar wrote the result. The model gets all four in one block.
 
