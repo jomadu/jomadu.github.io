@@ -27,3 +27,17 @@ layout: default
   {%- endif %}
 {%- endfor %}
 </ul>
+{%- assign dives = site.deep_dives | where: "series", series.slug | sort: "date" %}
+{%- if dives.size > 0 %}
+<h2>Going deeper</h2>
+<p>Technical pieces for engineers, each standing on its own.</p>
+<ul class="post-cards">
+{%- for d in dives %}
+  <li class="post-card">
+    <span class="post-meta">Deep dive · {{ d.date | date: "%B %-d, %Y" }}</span>
+    <h3><a class="post-link" href="{{ d.url | relative_url }}">{{ d.title | escape }}</a></h3>
+    {%- if d.reader %}<p class="post-card-summary">A deep dive {{ d.reader }}.</p>{% endif %}
+  </li>
+{%- endfor %}
+</ul>
+{%- endif %}

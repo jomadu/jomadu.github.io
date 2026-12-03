@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{%- assign series = site.data.series | where: "slug", page.series | first -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-series"><em>A deep dive{% if series %} in <a href="{{ '/blog/series/' | append: series.slug | append: '/' | relative_url }}">{{ series.title }}</a>{% endif %}{% if page.reader %}, {{ page.reader }}{% endif %}.</em></p>
+    <p class="post-meta"><time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+    {% include tag-chips.html tags=page.tags %}
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <nav class="series-nav">
+    {%- assign linked = "" | split: "" -%}
+    {%- for slug in page.posts -%}
+      {%- assign post = site.posts | where: "slug", slug | first -%}
+      {%- if post %}{% assign linked = linked | push: post %}{% endif -%}
+    {%- endfor %}
+    {%- if linked.size > 0 %}
+    <p>Goes deeper on:
+    {%- for post in linked %} <a href="{{ post.url | relative_url }}">{% if post.part != nil %}Part {{ post.part }}: {% endif %}{{ post.title }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- endif %}
+    <p><a href="{{ '/blog/deep-dives/' | relative_url }}">All deep dives</a></p>
+  </nav>
+</article>

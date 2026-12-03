@@ -10,6 +10,13 @@ plugins:
 permalink: /blog/posts/:title/
 future: false
 
+# Deep dives: longer technical pieces, kept out of the post list and RSS. Each names its series and the
+# posts that link to it; the series page lists them under "Going deeper".
+collections:
+  deep_dives:
+    output: true
+    permalink: /blog/deep-dives/:name/
+
 # Posts per page on /blog/ (pagination runs in the browser).
 blog_page_size: 10
 
