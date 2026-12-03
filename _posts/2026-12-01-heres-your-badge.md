@@ -10,7 +10,7 @@ image: /assets/blog/heres-your-badge/card.png
 tags: [ai-agents, security, how-llms-work, prompt-injection, access-control]
 ---
 
-This series follows Adam Shostack's four questions for anything you want to protect: what are we working on, what can go wrong, what are we going to do about it, and did we do a good job? [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf) We're still on the first.
+This series follows Adam Shostack's four questions for anything you want to protect: what are we working on, what can go wrong, what are we going to do about it, and did we do a good job? [[1]](https://shostack.org/files/papers/The_Four_Question_Framework.pdf) Like the last post, this one is about what we're working on.
 
 The last post was about the model, the large language model (LLM) at the center of an agent. It's a program that continues whatever text it's given. It can't book an appointment itself. It can only write out a request to book one, in a format it was trained to use, and something else has to read that request and carry it out: the agent.
 
@@ -28,7 +28,7 @@ Here's the phone agent and everything around it, drawn as a map of where informa
 
 ### A caller asks for an appointment (flows 1 and 2)
 
-A caller phones in and asks to book a checkup. By the time the agent sees it, their voice has been turned into text. That text goes to the *agent loop*, the ordinary code at the center of the agent. The first thing the agent loop does is add the message to the *conversation history*, a running record of everything said and done in this call so far, kept in order.
+A caller phones in and asks to book a checkup. By the time the agent sees it, their voice has been turned into text. That text goes to the *agent loop*, the ordinary code at the center of the agent. The agent loop adds the message to the *conversation history*, a running record of everything said and done in this call so far, kept in order.
 
 ### The context is built (flows 3, 4 and 5)
 
@@ -112,7 +112,7 @@ Go back to the context the phone call built, the one the agent loop sent to the 
 
 Each strip has a different author, and the model gets them all as one block.
 
-*Untrusted input* is anything the clinic didn't write itself. The caller's words are the obvious example, but a web page, a tool's result and a note pulled from memory count too. The clinic doesn't control what's in them.
+*Untrusted input* is anything the clinic didn't write itself. The caller's words are the obvious example, but anything else the agent reads counts too, such as a tool's result or a note pulled from memory. The clinic doesn't control what's in them.
 
 Each part does carry a label, like "system," "user" or "tool result." But nothing enforces those labels. They're more text in the same block, and the model can still take orders from any part of it. OWASP's guide for people building agents describes these labels as "provenance cues rather than security boundaries" [[6]](https://genai.owasp.org/resource/securing-agentic-applications-v2/).
 
